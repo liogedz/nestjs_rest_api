@@ -97,6 +97,21 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
 
+## Following learning video on youtube
+
+- if you clonned this, first do:
+
+```bash
+echo "DATABASE_URL="file:./dev.db"" > .env
+```
+
+- then
+
+```bash
+npm install
+npx prisma generate
+```
+
 - This is to accompany nice `nestjs` learning video on [youtube](https://www.youtube.com/watch?v=8_X0nSrzrCw&t=4724s)
 - Was trying to follow...
 
@@ -109,10 +124,13 @@ nest g mo users
 ```
 
 - put inside:
+
+```
   @Module({
   controllers: [],
   providers: [],
   })
+```
 
 - Create custom `users` controller and service
 

@@ -14,9 +14,7 @@ export class EmployeesService {
   async findAll(role?: Role) {
     if (role) {
       return this.databaseService.employee.findMany({
-        where: {
-          role,
-        },
+        where: { role },
       });
     }
     return this.databaseService.employee.findMany();

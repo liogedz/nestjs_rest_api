@@ -15,13 +15,14 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:3000/users",
+					"raw": "http://localhost:3000/api/users",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
 					"port": "3000",
 					"path": [
+						"api",
 						"users"
 					],
 					"query": [
@@ -44,13 +45,14 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:3000/users/3",
+					"raw": "http://localhost:3000/api/users/3",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
 					"port": "3000",
 					"path": [
+						"api",
 						"users",
 						"3"
 					]
@@ -76,13 +78,14 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:3000/users/",
+					"raw": "http://localhost:3000/api/users/",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
 					"port": "3000",
 					"path": [
+						"api",
 						"users",
 						""
 					]
@@ -108,13 +111,14 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:3000/users/4",
+					"raw": "http://localhost:3000/api/users/4",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
 					"port": "3000",
 					"path": [
+						"api",
 						"users",
 						"4"
 					]
@@ -131,13 +135,14 @@
 				"method": "DELETE",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:3000/users/3",
+					"raw": "http://localhost:3000/api/users/3",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
 					"port": "3000",
 					"path": [
+						"api",
 						"users",
 						"3"
 					]
@@ -155,7 +160,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\n    \"name\": \"Sara Black\",\n    \"email\": \"sara@gold.net\",\n    \"role\": \"INTERN\"\n}",
+					"raw": "{\n    \"name\": \"Some Bitch\",\n    \"email\": \"some@bitch.net\",\n    \"role\": \"ADMIN\"\n}",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -163,13 +168,14 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:3000/employees",
+					"raw": "http://localhost:3000/api/employees",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
 					"port": "3000",
 					"path": [
+						"api",
 						"employees"
 					],
 					"query": [
@@ -199,13 +205,14 @@
 					"raw": "{\n    \"name\": \"Sara Black\",\n    \"email\": \"sara@gold.net\",\n    \"role\": \"INTERN\"\n}"
 				},
 				"url": {
-					"raw": "http://localhost:3000/employees",
+					"raw": "http://localhost:3000/api/employees",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
 					"port": "3000",
 					"path": [
+						"api",
 						"employees"
 					],
 					"query": [
@@ -235,13 +242,14 @@
 					"raw": "{\n    \"name\": \"Sara Black\",\n    \"email\": \"sara@gold.net\",\n    \"role\": \"INTERN\"\n}"
 				},
 				"url": {
-					"raw": "http://localhost:3000/employees/1",
+					"raw": "http://localhost:3000/api/employees/1",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
 					"port": "3000",
 					"path": [
+						"api",
 						"employees",
 						"1"
 					],
@@ -266,7 +274,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\n   \"email\": \"alex@smoths.net\"\n}",
+					"raw": "{\n   \"email\": \"alex@comfort.net\"\n}",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -274,13 +282,14 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:3000/employees/1",
+					"raw": "http://localhost:3000/api/employees/1",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
 					"port": "3000",
 					"path": [
+						"api",
 						"employees",
 						"1"
 					],
