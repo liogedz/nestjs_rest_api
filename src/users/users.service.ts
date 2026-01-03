@@ -20,11 +20,9 @@ export class UsersService {
   findAll(role?: Role) {
     if (role) {
       const rolesArray = this.users.filter((user) => user.role === role);
-      if (rolesArray.length === 0) {
+      if (rolesArray.length === 0)
         throw new NotFoundException(`No users found with role ${role}`);
-      } else {
-        return rolesArray;
-      }
+      return rolesArray;
     }
     return this.users;
   }
